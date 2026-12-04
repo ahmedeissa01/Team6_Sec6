@@ -4,9 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>CareFirst Clinic - Appointment</title>
-
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
@@ -15,156 +13,167 @@
 
     <!-- Navbar -->
     <header class="navbar">
-    <nav class="container">
-        <a href="index.html" class="logo">CareFirst Clinic</a>
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="departments.html">Departments</a>
-            <a href="doctors.html">Doctors</a>
-            <a href="appointment.html" class="active">Appointment</a>
-            <a href="news.html">News</a>
-            <a href="contact.html">Contact</a>
-        </div>
-    </nav>
-</header>
+        <nav class="container">
+            <a href="index.html" class="logo">CareFirst <span>Clinic</span></a>
 
-    <!-- Appointment Hero -->
-    <section class="page-header">
-        <h1>Book Your Appointment</h1>
-        <p>
-            Schedule your visit with our experienced medical specialists.
-            Your health is our priority.
-        </p>
-    </section>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="departments.html">Departments</a>
+                <a href="doctors.html">Doctors</a>
+                <a href="appointment.html" class="active">Appointment</a>
+                <a href="news.html">News</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
 
-    <!-- Appointment Section -->
-    <section class="section container appointment-section">
+    <!-- Balanced Modern Appointment Layout -->
+    <section class="booking-page container">
 
-        <div class="appointment-info">
-            <h2>Your Health, Our Priority</h2>
+        <div class="booking-layout">
 
-            <p>
-                Book your medical appointment easily and choose
-                the department that suits your needs.
-            </p>
+            <!-- Left Column: Intro + Clean Photo + Compact Info -->
+            <div class="booking-sidebar">
+                <span class="eyebrow">Online Appointment</span>
+                <h1>Book Your Visit</h1>
+                <p class="sidebar-desc">Schedule your clinic appointment in seconds and receive instant confirmation.</p>
 
-            <div class="appointment-feature">
-                <h3>Qualified Doctors</h3>
-                <p>Experienced specialists ready to help you.</p>
+                <div class="sidebar-photo">
+                    <img src="images/appointment-clinic.jpg" alt="CareFirst Clinic Medical Team">
+                </div>
+
+                <div class="sidebar-info-card">
+                    <div class="sidebar-info-row">
+                        <span>Working Hours</span>
+                        <strong>Sat - Thu: 9 AM - 9 PM</strong>
+                    </div>
+                    <div class="sidebar-info-row">
+                        <span>Friday</span>
+                        <strong>Closed</strong>
+                    </div>
+                    <div class="sidebar-info-row">
+                        <span>Emergency</span>
+                        <strong><a href="tel:123" class="meta-emergency">Call 123</a></strong>
+                    </div>
+                    <div class="sidebar-info-row">
+                        <span>Location</span>
+                        <strong>15 Al-Tahrir Medical St, Cairo</strong>
+                    </div>
+                </div>
             </div>
 
-            <div class="appointment-feature">
-                <h3>Easy Booking</h3>
-                <p>Choose your preferred date and time.</p>
-            </div>
+            <!-- Right Column: Compact Modern Form Card -->
+            <div class="booking-card">
+                <form id="appointmentForm" novalidate>
 
-            <div class="appointment-feature">
-                <h3>Quality Healthcare</h3>
-                <p>We care about your comfort and safety.</p>
-            </div>
-        </div>
-
-        <!-- Booking Form -->
-        <div class="appointment-form-card">
-
-            <h2>Appointment Form</h2>
-            <p>Fill in your information to book a visit.</p>
-
-            <form id="appointmentForm" novalidate>
-
-                <div class="form-group">
-                    <label for="patientName">Full Name</label>
-                    <input
-                        type="text"
-                        id="patientName"
-                        placeholder="Enter your full name"
-                        required>
-                </div>
-
-                <div class="form-group">
-                    <label for="phone">Phone Number</label>
-                    <input
-                        type="tel"
-                        id="phone"
-                        placeholder="Enter your phone number"
-                        required>
-                </div>
-
-                <div class="form-group">
-                    <label for="email">Email Address</label>
-                    <input
-                        type="email"
-                        id="email"
-                        placeholder="Enter your email"
-                        required>
-                </div>
-
-                <div class="form-group">
-                    <label for="department">Select Department</label>
-                    <select id="department" required>
-                        <option value="">Choose a department</option>
-                        <option value="Cardiology">Cardiology</option>
-                        <option value="Neurology">Neurology</option>
-                        <option value="Orthopedics">Orthopedics</option>
-                        <option value="Pediatrics">Pediatrics</option>
-                        <option value="Dentistry">Dentistry</option>
-                        <option value="Ophthalmology">Ophthalmology</option>
-                    </select>
-                </div>
-
-                <div class="form-row">
-
-                    <div class="form-group">
-                        <label for="date">Appointment Date</label>
-                        <input
-                            type="date"
-                            id="date"
-                            required>
+                    <!-- Step 1: Patient Information -->
+                    <div class="form-section-title">
+                        <span>01</span>
+                        <h2>Patient Information</h2>
                     </div>
 
                     <div class="form-group">
-                        <label for="time">Appointment Time</label>
-                        <select id="time" required>
-    <option value="">Choose a time</option>
-    <option value="09:00 AM">09:00 AM</option>
-    <option value="10:00 AM">10:00 AM</option>
-    <option value="11:00 AM">11:00 AM</option>
-    <option value="12:00 PM">12:00 PM</option>
-    <option value="01:00 PM">01:00 PM</option>
-    <option value="02:00 PM">02:00 PM</option>
-    <option value="03:00 PM">03:00 PM</option>
-    <option value="04:00 PM">04:00 PM</option>
-    <option value="05:00 PM">05:00 PM</option>
-    <option value="06:00 PM">06:00 PM</option>
-    <option value="07:00 PM">07:00 PM</option>
-    <option value="08:00 PM">08:00 PM</option>
-</select>
+                        <label for="patientName">Full Name *</label>
+                        <input type="text" id="patientName" placeholder="Enter your full name" required>
                     </div>
 
-                </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" placeholder="e.g. 01012345678" required>
+                        </div>
 
-                <div class="form-group">
-                    <label for="notes">Additional Notes</label>
-                    <textarea
-                        id="notes"
-                        rows="4"
-                        placeholder="Write any additional information..."></textarea>
-                </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" placeholder="name@example.com" required>
+                        </div>
+                    </div>
 
-                <button type="submit" class="appointment-submit">
-                    Confirm Appointment
-                </button>
+                    <!-- Step 2: Visit Details -->
+                    <div class="form-section-title form-section-divider">
+                        <span>02</span>
+                        <h2>Visit Details</h2>
+                    </div>
 
-                <p id="formMessage"></p>
+                    <div class="form-group">
+                        <label for="department">Department *</label>
+                        <select id="department" required>
+                            <option value="">Choose a department</option>
+                            <option value="Cardiology">Cardiology</option>
+                            <option value="Neurology">Neurology</option>
+                            <option value="Orthopedics">Orthopedics</option>
+                            <option value="Pediatrics">Pediatrics</option>
+                            <option value="Dentistry">Dentistry</option>
+                            <option value="Ophthalmology">Ophthalmology</option>
+                        </select>
+                    </div>
 
-            </form>
+                    <!-- Compact Specialist Preview Strip (Appears when department is chosen) -->
+                    <div class="doctor-preview-strip" id="doctorPreviewStrip">
+                        <img src="images/doctor1.jpg" alt="Assigned specialist" id="stripDoctorImg">
+                        <div class="strip-text">
+                            <strong id="stripDoctorName">Dr. Ahmed Hassan</strong>
+                            <span id="stripDoctorDays">Available: Saturday, Monday, Wednesday</span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Preferred Date *</label>
+                            <input type="date" id="date" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="time">Preferred Time *</label>
+                            <select id="time" required>
+                                <option value="">Choose a time</option>
+                                <option value="09:00 AM">09:00 AM</option>
+                                <option value="10:00 AM">10:00 AM</option>
+                                <option value="11:00 AM">11:00 AM</option>
+                                <option value="12:00 PM">12:00 PM</option>
+                                <option value="01:00 PM">01:00 PM</option>
+                                <option value="02:00 PM">02:00 PM</option>
+                                <option value="03:00 PM">03:00 PM</option>
+                                <option value="04:00 PM">04:00 PM</option>
+                                <option value="05:00 PM">05:00 PM</option>
+                                <option value="06:00 PM">06:00 PM</option>
+                                <option value="07:00 PM">07:00 PM</option>
+                                <option value="08:00 PM">08:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">Additional Notes (Optional)</label>
+                        <textarea id="notes" rows="3" placeholder="Any symptoms or extra details for your doctor..."></textarea>
+                    </div>
+
+                    <button type="submit" class="booking-submit-btn">Confirm Appointment</button>
+
+                    <!-- Dynamic Validation or Confirmation Ticket -->
+                    <div id="formMessage"></div>
+
+                </form>
+            </div>
+
         </div>
 
     </section>
 
     <!-- Footer -->
     <footer class="footer">
-        <p>CareFirst Clinic - 2026</p>
+        <div class="container">
+            <p class="footer-logo">CareFirst Clinic</p>
+            <p class="footer-links">
+                <a href="index.html">Home</a> |
+                <a href="departments.html">Departments</a> |
+                <a href="doctors.html">Doctors</a> |
+                <a href="appointment.html">Appointment</a> |
+                <a href="news.html">News</a> |
+                <a href="contact.html">Contact</a>
+            </p>
+            <p class="footer-copy">CareFirst Clinic &copy; 2026. All rights reserved.</p>
+        </div>
     </footer>
 
 </body>

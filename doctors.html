@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CareFirst Clinic - Doctors</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
@@ -44,87 +45,98 @@
             <p>Professional care from doctors you can trust.</p>
         </div>
 
+        <!-- Department Filter Buttons (Bonus) -->
+        <div class="filter-bar">
+            <button type="button" class="filter-btn active" data-filter="All">All</button>
+            <button type="button" class="filter-btn" data-filter="Cardiology">Cardiology</button>
+            <button type="button" class="filter-btn" data-filter="Neurology">Neurology</button>
+            <button type="button" class="filter-btn" data-filter="Orthopedics">Orthopedics</button>
+            <button type="button" class="filter-btn" data-filter="Pediatrics">Pediatrics</button>
+            <button type="button" class="filter-btn" data-filter="Dentistry">Dentistry</button>
+            <button type="button" class="filter-btn" data-filter="Ophthalmology">Ophthalmology</button>
+        </div>
+
         <div class="grid doctors-grid">
 
             <!-- Doctor 1 -->
-            <div class="card doctor-card">
+            <div class="card doctor-card" data-department="Cardiology">
                 <img src="images/doctor1.jpg" alt="Dr. Ahmed Hassan">
                 <div class="doctor-info">
                     <span class="doctor-tag">Heart Care</span>
                     <h3>Dr. Ahmed Hassan</h3>
                     <p class="doctor-specialty">Cardiologist</p>
                     <p>Available: Saturday, Monday, Wednesday</p>
-                    <a href="appointment.html" class="doctor-btn">
+                    <a href="appointment.html?dept=Cardiology" class="doctor-btn">
                         Book Appointment →
                     </a>
                 </div>
             </div>
 
             <!-- Doctor 2 -->
-            <div class="card doctor-card">
+            <div class="card doctor-card" data-department="Neurology">
                 <img src="images/doctor2.jpg" alt="Dr. Sara Mohamed">
                 <div class="doctor-info">
                     <span class="doctor-tag">Brain & Nerves</span>
                     <h3>Dr. Sara Mohamed</h3>
                     <p class="doctor-specialty">Neurologist</p>
                     <p>Available: Sunday, Tuesday, Thursday</p>
-                    <a href="appointment.html" class="doctor-btn">
+                    <a href="appointment.html?dept=Neurology" class="doctor-btn">
                         Book Appointment →
                     </a>
                 </div>
             </div>
 
             <!-- Doctor 3 -->
-            <div class="card doctor-card">
+            <div class="card doctor-card" data-department="Orthopedics">
                 <img src="images/doctor3.jpg" alt="Dr. Omar Ali">
                 <div class="doctor-info">
                     <span class="doctor-tag">Bones & Joints</span>
                     <h3>Dr. Omar Ali</h3>
                     <p class="doctor-specialty">Orthopedic</p>
                     <p>Available: Saturday, Tuesday, Thursday</p>
-                    <a href="appointment.html" class="doctor-btn">
+                    <a href="appointment.html?dept=Orthopedics" class="doctor-btn">
                         Book Appointment →
                     </a>
                 </div>
             </div>
 
             <!-- Doctor 4 -->
-            <div class="card doctor-card">
+            <div class="card doctor-card" data-department="Pediatrics">
                 <img src="images/doctor4.jpg" alt="Dr. Nour Ibrahim">
                 <div class="doctor-info">
                     <span class="doctor-tag">Child Health</span>
                     <h3>Dr. Nour Ibrahim</h3>
                     <p class="doctor-specialty">Pediatrician</p>
                     <p>Available: Saturday, Monday, Wednesday</p>
-                    <a href="appointment.html" class="doctor-btn">
+                    <a href="appointment.html?dept=Pediatrics" class="doctor-btn">
                         Book Appointment →
                     </a>
                 </div>
             </div>
 
             <!-- Doctor 5 -->
-            <div class="card doctor-card">
+            <div class="card doctor-card" data-department="Dentistry">
                 <img src="images/doctor5.jpg" alt="Dr. Youssef Adel">
                 <div class="doctor-info">
                     <span class="doctor-tag">Dental Care</span>
                     <h3>Dr. Youssef Adel</h3>
                     <p class="doctor-specialty">Dentist</p>
                     <p>Available: Sunday, Monday, Thursday</p>
-                    <a href="appointment.html" class="doctor-btn">
+                    <a href="appointment.html?dept=Dentistry" class="doctor-btn">
                         Book Appointment →
                     </a>
                 </div>
             </div>
 
             <!-- Doctor 6 -->
-            <div class="card doctor-card">
+            <div class="card doctor-card" data-department="Ophthalmology">
                 <img src="images/doctor6.jpg" alt="Dr. Farah Samir">
                 <div class="doctor-info">
                     <span class="doctor-tag">Eye Care</span>
                     <h3>Dr. Farah Samir</h3>
                     <p class="doctor-specialty">Ophthalmologist</p>
                     <p>Available: Sunday, Tuesday, Wednesday</p>
-                    <a href="appointment.html" class="doctor-btn">
+                    <a href="appointment.html?dept=Ophthalmology" class="doctor-btn">
                         Book Appointment →
                     </a>
                 </div>
