@@ -854,3 +854,10 @@ h1, h2, h3, .logo {
         gap: 0;
     }
 }
+
+#formMessage {
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 8px;
+    line-height: 1.8;
+}
