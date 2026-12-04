@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareFirst Clinic - Appointment</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+    <nav class="container">
+        <a href="index.html" class="logo">CareFirst Clinic</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="departments.html">Departments</a>
+            <a href="doctors.html">Doctors</a>
+            <a href="appointment.html" class="active">Appointment</a>
+            <a href="news.html">News</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+</header>
+
+    <!-- Appointment Hero -->
+    <section class="appointment-hero">
+        <h1>Book Your Appointment</h1>
+        <p>
+            Schedule your visit with our experienced medical specialists.
+            Your health is our priority.
+        </p>
+    </section>
+
+    <!-- Appointment Section -->
+    <section class="section container appointment-section">
+
+        <div class="appointment-info">
+            <h2>Your Health, Our Priority</h2>
+
+            <p>
+                Book your medical appointment easily and choose
+                the department that suits your needs.
+            </p>
+
+            <div class="appointment-feature">
+                <h3>Qualified Doctors</h3>
+                <p>Experienced specialists ready to help you.</p>
+            </div>
+
+            <div class="appointment-feature">
+                <h3>Easy Booking</h3>
+                <p>Choose your preferred date and time.</p>
+            </div>
+
+            <div class="appointment-feature">
+                <h3>Quality Healthcare</h3>
+                <p>We care about your comfort and safety.</p>
+            </div>
+        </div>
+
+        <!-- Booking Form -->
+        <div class="appointment-form-card">
+
+            <h2>Appointment Form</h2>
+            <p>Fill in your information to book a visit.</p>
+
+            <form id="appointmentForm" novalidate>
+
+                <div class="form-group">
+                    <label for="patientName">Full Name</label>
+                    <input
+                        type="text"
+                        id="patientName"
+                        placeholder="Enter your full name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Enter your phone number"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="department">Select Department</label>
+                    <select id="department" required>
+                        <option value="">Choose a department</option>
+                        <option value="Cardiology">Cardiology</option>
+                        <option value="Neurology">Neurology</option>
+                        <option value="Orthopedics">Orthopedics</option>
+                        <option value="Pediatrics">Pediatrics</option>
+                        <option value="Dentistry">Dentistry</option>
+                        <option value="Ophthalmology">Ophthalmology</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="date">Appointment Date</label>
+                        <input
+                            type="date"
+                            id="date"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="time">Appointment Time</label>
+                        <select id="time" required>
+    <option value="">Choose a time</option>
+    <option value="09:00 AM">09:00 AM</option>
+    <option value="10:00 AM">10:00 AM</option>
+    <option value="11:00 AM">11:00 AM</option>
+    <option value="12:00 PM">12:00 PM</option>
+    <option value="01:00 PM">01:00 PM</option>
+    <option value="02:00 PM">02:00 PM</option>
+    <option value="03:00 PM">03:00 PM</option>
+    <option value="04:00 PM">04:00 PM</option>
+    <option value="05:00 PM">05:00 PM</option>
+    <option value="06:00 PM">06:00 PM</option>
+    <option value="07:00 PM">07:00 PM</option>
+    <option value="08:00 PM">08:00 PM</option>
+</select>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">Additional Notes</label>
+                    <textarea
+                        id="notes"
+                        rows="4"
+                        placeholder="Write any additional information..."></textarea>
+                </div>
+
+                <button type="submit" class="appointment-submit">
+                    Confirm Appointment
+                </button>
+
+                <p id="formMessage"></p>
+
+            </form>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>CareFirst Clinic - 2026</p>
+    </footer>
+
+</body>
+</html>

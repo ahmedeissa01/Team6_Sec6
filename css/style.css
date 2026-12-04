@@ -669,3 +669,188 @@ h1, h2, h3, .logo {
         font-size: 30px;
     }
 }
+
+
+/* ============================= */
+/* Appointment Page */
+/* ============================= */
+
+.appointment-hero {
+    background-color: #193B50;
+    color: #ffffff;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.appointment-hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.appointment-hero p {
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* Appointment Layout */
+
+.appointment-section {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 40px;
+    align-items: start;
+}
+
+/* Left Information */
+
+.appointment-info {
+    padding: 25px 10px;
+}
+
+.appointment-info h2 {
+    color: #193B50;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.appointment-info > p {
+    color: #667781;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.appointment-feature {
+    border-left: 4px solid #087E8B;
+    padding: 12px 18px;
+    margin-bottom: 22px;
+    background-color: #ffffff;
+    border-radius: 0 10px 10px 0;
+}
+
+.appointment-feature h3 {
+    color: #193B50;
+    margin-bottom: 8px;
+}
+
+.appointment-feature p {
+    color: #667781;
+    line-height: 1.6;
+}
+
+/* Form Card */
+
+.appointment-form-card {
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+}
+
+.appointment-form-card h2 {
+    color: #193B50;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.appointment-form-card > p {
+    color: #667781;
+    margin-bottom: 25px;
+}
+
+/* Form Fields */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    color: #263746;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #dce5e9;
+    border-radius: 8px;
+    background-color: #fbfdfe;
+    color: #263746;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #087E8B;
+    box-shadow: 0 0 0 3px rgba(8, 126, 139, 0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* Date and Time */
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+/* Submit Button */
+
+.appointment-submit {
+    width: 100%;
+    padding: 15px;
+    background-color: #087E8B;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.appointment-submit:hover {
+    background-color: #193B50;
+}
+
+/* Form Message */
+
+#formMessage {
+    margin-top: 18px;
+    line-height: 1.6;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .appointment-section {
+        grid-template-columns: 1fr;
+    }
+
+    .appointment-hero h1 {
+        font-size: 30px;
+    }
+
+    .appointment-form-card {
+        padding: 22px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
