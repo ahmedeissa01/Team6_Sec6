@@ -1,86 +1,135 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CareFirst Clinic</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
- <!-- Navbar -->
+    <!-- Navbar -->
     <header class="navbar">
         <nav class="container">
-            <a href="index.html" class="logo">CareFirst Clinic</a>
+            <a href="index.html" class="logo">CareFirst <span>Clinic</span></a>
 
-            <a href="index.html">Home</a>
-            <a href="departments.html">Departments</a>
-            <a href="doctors.html">Doctors</a>
-            <a href="appointment.html">Appointment</a>
-            <a href="news.html">News</a>
-            <a href="contact.html">Contact</a>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="departments.html">Departments</a>
+                <a href="doctors.html">Doctors</a>
+                <a href="appointment.html">Appointment</a>
+                <a href="news.html">News</a>
+                <a href="contact.html">Contact</a>
+            </div>
         </nav>
     </header>
 
-<!-- Home -->
+    <!-- Home Hero -->
     <section class="hero">
-        <h1>Your Health Comes First</h1>
-        <p>Expert care, modern medicine, and a healthier tomorrow.</p>
-    <a href="appointment.html" class="btn">Book an Appointment</a>
+        <div class="container hero-content">
+            <h1>Your Health Comes First</h1>
+            <p>Expert care, modern medicine, and a healthier tomorrow for you and your family.</p>
+            <div class="hero-buttons">
+                <a href="appointment.html" class="btn">Book an Appointment</a>
+                <a href="departments.html" class="btn btn-glass">Our Departments</a>
+            </div>
+        </div>
     </section>
 
-<!-- Services -->
+    <!-- Services -->
     <section class="section container">
         <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">Complete healthcare services designed around your comfort and safety.</p>
 
         <div class="grid">
-        <div class="card">
-            <div class="icon">🩺</div>
-            <h3>General Check-ups</h3>
-            <p>Regular medical examinations.</p>
-        </div>
+            <div class="card service-card">
+                <span class="service-number">01</span>
+                <h3>General Check-ups</h3>
+                <p>Regular medical examinations and preventive care to keep you healthy all year round.</p>
+            </div>
 
-        <div class="card">
-            <div class="icon">🧪</div>
-            <h3>Laboratory Tests</h3>
-            <p>Accurate laboratory tests.</p>
-        </div>
+            <div class="card service-card">
+                <span class="service-number">02</span>
+                <h3>Laboratory Tests</h3>
+                <p>Fast and accurate laboratory diagnostics using modern medical equipment.</p>
+            </div>
 
-        <div class="card">
-            <div class="icon">👨‍⚕️</div>
-            <h3>Specialist Care</h3>
-            <p>Experienced specialist doctors.</p>
-        </div>
-
+            <div class="card service-card">
+                <span class="service-number">03</span>
+                <h3>Specialist Care</h3>
+                <p>Experienced specialist doctors ready to provide personalized treatment plans.</p>
+            </div>
         </div>
     </section>
 
-   <!-- Working Hours and Emergency -->
-<section class="section container">
+    <!-- About Clinic -->
+    <section class="section container">
+        <div class="about-box">
+            <div class="about-image">
+                <img src="images/about-clinic.jpg" alt="CareFirst Clinic consultation desk">
+            </div>
 
-    <div class="grid two-cards">
+            <div class="about-text">
+                <h2>Why Choose CareFirst Clinic?</h2>
+                <p>We combine experienced doctors, modern medical facilities, and a calm welcoming environment so every visit feels clear and reassuring.</p>
 
-        <div class="card emergency">
-            <h2 class="section-title">Working Hours</h2>
-            <p>Saturday - Thursday: 9 AM - 9 PM</p>
-            <p>Friday: Closed</p>
+                <ul class="about-list">
+                    <li>Qualified specialists across 6 medical departments</li>
+                    <li>Simple and fast online appointment booking</li>
+                    <li>Immediate emergency support during clinic hours</li>
+                </ul>
+
+                <a href="departments.html" class="btn btn-primary">Explore Departments</a>
+            </div>
         </div>
+    </section>
 
-        <div class="card emergency">
-            <h2 class="section-title">Emergency Number</h2>
-            <p class="big-number">
-                <a href="tel:123">123</a>
-            </p>
-            <p>Clinic emergencies: Saturday - Thursday, 9 AM - 9 PM</p>
+    <!-- Working Hours and Emergency -->
+    <section class="section container">
+        <div class="info-banner">
+            <div class="info-panel">
+                <h2>Working Hours</h2>
+                <p class="panel-note">Walk-ins and scheduled visits are welcome throughout the week.</p>
+
+                <div class="hours-row">
+                    <span>Saturday - Thursday</span>
+                    <strong>9:00 AM - 9:00 PM</strong>
+                </div>
+
+                <div class="hours-row">
+                    <span>Friday</span>
+                    <strong>Closed</strong>
+                </div>
+            </div>
+
+            <div class="info-panel emergency-panel">
+                <span class="emergency-label">Urgent Care</span>
+                <h2>Emergency Number</h2>
+                <p class="big-number">
+                    <a href="tel:123">123</a>
+                </p>
+                <p class="panel-note">Clinic emergencies: Saturday - Thursday, 9:00 AM - 9:00 PM</p>
+                <a href="tel:123" class="btn btn-emergency">Call 123 Now</a>
+            </div>
         </div>
+    </section>
 
-    </div>
-
-</section>
-
-     <!-- Footer -->
+    <!-- Footer -->
     <footer class="footer">
-        <p>CareFirst Clinic - 2026</p>
+        <div class="container">
+            <p class="footer-logo">CareFirst Clinic</p>
+            <p class="footer-links">
+                <a href="index.html">Home</a> |
+                <a href="departments.html">Departments</a> |
+                <a href="doctors.html">Doctors</a> |
+                <a href="appointment.html">Appointment</a> |
+                <a href="news.html">News</a> |
+                <a href="contact.html">Contact</a>
+            </p>
+            <p class="footer-copy">CareFirst Clinic &copy; 2026. All rights reserved.</p>
+        </div>
     </footer>
 
 </body>

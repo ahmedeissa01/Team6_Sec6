@@ -1,7 +1,9 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CareFirst Clinic - Departments</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -11,69 +13,120 @@
     <!-- Navbar -->
     <header class="navbar">
         <nav class="container">
-            <a href="index.html" class="logo">CareFirst Clinic</a>
+            <a href="index.html" class="logo">CareFirst <span>Clinic</span></a>
 
-            <a href="index.html">Home</a>
-            <a href="departments.html">Departments</a>
-            <a href="doctors.html">Doctors</a>
-            <a href="appointment.html">Appointment</a>
-            <a href="news.html">News</a>
-            <a href="contact.html">Contact</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="departments.html" class="active">Departments</a>
+                <a href="doctors.html">Doctors</a>
+                <a href="appointment.html">Appointment</a>
+                <a href="news.html">News</a>
+                <a href="contact.html">Contact</a>
+            </div>
         </nav>
     </header>
 
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Departments</h1>
+            <p>Discover our specialized medical departments, providing quality care for every stage of life.</p>
+        </div>
+    </section>
+
     <!-- Departments -->
     <section class="section container">
-
-        <h1 class="section-title">Our Departments</h1>
-
-        <p>Discover our specialized medical departments, providing quality care for every stage of life.</p>
-
         <div class="grid">
 
-            <div class="card">
-                <div class="icon">❤️</div>
-                <h3>Cardiology</h3>
-                <p>Specialized care for heart and blood vessel health.</p>
+            <div class="dept-card">
+                <div class="dept-img">
+                    <img src="images/dept-cardiology.jpg" alt="Cardiology Department">
+                </div>
+                <div class="dept-body">
+                    <span class="dept-tag">Heart Care</span>
+                    <h3>Cardiology</h3>
+                    <p>Specialized care for heart and blood vessel health, ECG screenings, and check-ups.</p>
+                    <a href="appointment.html" class="card-link">Book Appointment →</a>
+                </div>
             </div>
 
-            <div class="card">
-                <div class="icon">🧠</div>
-                <h3>Neurology</h3>
-                <p>Medical care for the brain and nervous system.</p>
+            <div class="dept-card">
+                <div class="dept-img">
+                    <img src="images/dept-neurology.jpg" alt="Neurology Department">
+                </div>
+                <div class="dept-body">
+                    <span class="dept-tag">Brain &amp; Nerves</span>
+                    <h3>Neurology</h3>
+                    <p>Medical care for the brain, spine, and nervous system with experienced specialists.</p>
+                    <a href="appointment.html" class="card-link">Book Appointment →</a>
+                </div>
             </div>
 
-            <div class="card">
-                <div class="icon">🦴</div>
-                <h3>Orthopedics</h3>
-                <p>Treatment and care for bones, joints and muscles.</p>
+            <div class="dept-card">
+                <div class="dept-img">
+                    <img src="images/dept-orthopedics.jpg" alt="Orthopedics Department">
+                </div>
+                <div class="dept-body">
+                    <span class="dept-tag">Bones &amp; Joints</span>
+                    <h3>Orthopedics</h3>
+                    <p>Treatment and rehabilitation for bones, joints, muscles, and sports injuries.</p>
+                    <a href="appointment.html" class="card-link">Book Appointment →</a>
+                </div>
             </div>
 
-            <div class="card">
-                <div class="icon">👶</div>
-                <h3>Pediatrics</h3>
-                <p>Healthcare services for infants and children.</p>
+            <div class="dept-card">
+                <div class="dept-img">
+                    <img src="images/dept-pediatrics.jpg" alt="Pediatrics Department">
+                </div>
+                <div class="dept-body">
+                    <span class="dept-tag">Child Health</span>
+                    <h3>Pediatrics</h3>
+                    <p>Friendly healthcare services, vaccinations, and growth check-ups for infants and children.</p>
+                    <a href="appointment.html" class="card-link">Book Appointment →</a>
+                </div>
             </div>
 
-            <div class="card">
-                <div class="icon">🦷</div>
-                <h3>Dentistry</h3>
-                <p>Dental care for healthy teeth and gums.</p>
+            <div class="dept-card">
+                <div class="dept-img">
+                    <img src="images/dept-dentistry.jpg" alt="Dentistry Department">
+                </div>
+                <div class="dept-body">
+                    <span class="dept-tag">Dental Care</span>
+                    <h3>Dentistry</h3>
+                    <p>Complete dental care, routine cleaning, and treatments for healthy teeth and gums.</p>
+                    <a href="appointment.html" class="card-link">Book Appointment →</a>
+                </div>
             </div>
 
-            <div class="card">
-                <div class="icon">👁️</div>
-                <h3>Ophthalmology</h3>
-                <p>Eye examinations and vision care services.</p>
+            <div class="dept-card">
+                <div class="dept-img">
+                    <img src="images/dept-ophthalmology.jpg" alt="Ophthalmology Department">
+                </div>
+                <div class="dept-body">
+                    <span class="dept-tag">Eye Care</span>
+                    <h3>Ophthalmology</h3>
+                    <p>Comprehensive eye examinations, vision testing, and modern eye care services.</p>
+                    <a href="appointment.html" class="card-link">Book Appointment →</a>
+                </div>
             </div>
 
         </div>
-
     </section>
 
     <!-- Footer -->
     <footer class="footer">
-        <p>CareFirst Clinic - 2026</p>
+        <div class="container">
+            <p class="footer-logo">CareFirst Clinic</p>
+            <p class="footer-links">
+                <a href="index.html">Home</a> |
+                <a href="departments.html">Departments</a> |
+                <a href="doctors.html">Doctors</a> |
+                <a href="appointment.html">Appointment</a> |
+                <a href="news.html">News</a> |
+                <a href="contact.html">Contact</a>
+            </p>
+            <p class="footer-copy">CareFirst Clinic &copy; 2026. All rights reserved.</p>
+        </div>
     </footer>
 
 </body>
