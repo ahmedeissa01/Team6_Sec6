@@ -6,12 +6,7 @@
 }
 
 body {
-<<<<<<< HEAD
-    background-color: #f4f8fb;
-    color: #263746;
-    font-family: Arial, sans-serif;
-    margin: 0;
-=======
+
     font-family: "Segoe UI", Arial, sans-serif;
     background-color: #eef6f9;
     background-image:
@@ -35,7 +30,7 @@ h1, h2, h3, .logo {
         opacity: 1;
         transform: translateY(0);
     }
->>>>>>> be50753c518bef362408aec7df8133a7d4453282
+
 }
 
 /* Container */
@@ -235,13 +230,7 @@ h1, h2, h3, .logo {
 
 /* Glass Service Cards */
 .card {
-<<<<<<< HEAD
-    background-color: #ffffff;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
-    text-align: center;
-=======
+
     background-color: rgba(255, 255, 255, 0.72);
     backdrop-filter: blur(10px);
     border: 1px solid rgba(255, 255, 255, 0.9);
@@ -249,9 +238,7 @@ h1, h2, h3, .logo {
     box-shadow: 0 8px 24px rgba(23, 59, 77, 0.08);
     transition: 0.3s;
     animation: fadeIn 0.7s ease;
->>>>>>> be50753c518bef362408aec7df8133a7d4453282
 }
-
 .card:hover {
     transform: translateY(-6px);
     box-shadow: 0 14px 30px rgba(23, 59, 77, 0.14);
@@ -556,64 +543,129 @@ h1, h2, h3, .logo {
         gap: 4px;
     }
 }
-<<<<<<< HEAD
 
-/* Departments Page */
 
-.section-title {
+/* Doctors Hero */
+.doctors-hero {
+    background: linear-gradient(135deg, #173b4d 0%, #087e8b 100%);
+    padding: 58px 20px;
     text-align: center;
-    margin-bottom: 25px;
+    color: white;
 }
 
-.section > p {
-    text-align: center;
-    margin-bottom: 35px;
+.doctors-hero-content {
+    max-width: 700px;
+    margin: auto;
 }
 
-.section .grid .card {
-    min-height: 180px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-
-.icon {
+.doctors-hero h1 {
     font-size: 40px;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
 }
 
+.doctors-hero p {
+    font-size: 17px;
+    line-height: 1.7;
+}
 
-/* Doctors Page */
-.doctors-intro {
+/* Doctors Heading */
+.doctors-heading {
     text-align: center;
-    margin-bottom: 35px;
-    line-height: 1.6;
+    margin-bottom: 40px;
 }
 
+.doctors-heading h2 {
+    font-size: 32px;
+    color: #193B50;
+    margin-bottom: 12px;
+}
+
+.doctors-heading p {
+    color: #667781;
+}
+
+/* Doctors Grid */
+.doctors-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+/* Doctor Cards */
 .doctor-card {
-    min-height: 260px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 10px;
+    padding: 0;
+    overflow: hidden;
+    text-align: left;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
 }
 
-.doctor-icon {
-    font-size: 55px;
+.doctor-card:hover {
+    transform: translateY(-6px);
+}
+
+.doctor-card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+}
+
+.doctor-info {
+    padding: 24px;
+}
+
+.doctor-tag {
+    display: inline-block;
+    background-color: #e5f1ef;
+    color: #087e8b;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.doctor-info h3 {
+    color: #193B50;
+    font-size: 21px;
     margin-bottom: 10px;
 }
 
-.doctor-card h3 {
+.doctor-specialty {
+    color: #087e8b;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.doctor-info p {
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.doctor-btn {
+    display: inline-block;
+    color: #087e8b;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 12px;
+    padding-top: 15px;
+    border-top: 1px solid #e5e9ec;
+    width: 100%;
+}
+
+.doctor-btn:hover {
     color: #193B50;
 }
 
-.doctor-card .specialty {
-    color: #087e8b;
-    font-weight: bold;
-}
+/* Mobile */
+@media (max-width: 768px) {
+    .doctors-grid {
+        grid-template-columns: 1fr;
+    }
 
-.doctor-card p {
-    line-height: 1.5;
+    .doctors-hero h1 {
+        font-size: 30px;
+    }
 }
-=======
->>>>>>> be50753c518bef362408aec7df8133a7d4453282
